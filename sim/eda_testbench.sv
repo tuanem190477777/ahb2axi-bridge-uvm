@@ -1,0 +1,12 @@
+// EDA Playground entry file. Playground keeps all files in one folder.
+`include "ahb_if.sv"
+`include "axi_if.sv"
+`include "reset_if.sv"
+`include "ahb_pkg.sv"
+`include "axi_pkg.sv"
+`include "bridge_env_pkg.sv"
+`include "bridge_seq_pkg.sv"
+`include "bridge_test_pkg.sv"
+`include "bridge_sva.sv"
+`include "ahb_other_sub.sv"
+`include "tb_top.sv"

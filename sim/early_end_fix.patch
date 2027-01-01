@@ -1,0 +1,10 @@
+--- a/rtl/m_ahb2axi_ctrl.sv
++++ b/rtl/m_ahb2axi_ctrl.sv
+@@ -642,6 +642,7 @@
+           else
+             w_fsm_ctrl_nxt_state = ENUM_ST_WR_BURST;
+         end else if ((reg_burst_term_seen | w_cap_stop) & ~w_cap_pop &
++                     (reg_burst_count >= reg_in_burst_count) &
+                      (reg_data_count >= reg_burst_count)) begin
+           w_fsm_ctrl_nxt_state = ENUM_ST_WR_SINGLE;
+         end
