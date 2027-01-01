@@ -1,0 +1,5 @@
+*.log
+xcelium.d/
+cov_work/
+*.vcd
+rtl/
